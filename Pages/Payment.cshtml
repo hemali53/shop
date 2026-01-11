@@ -1,0 +1,96 @@
+﻿@page
+@model shop.Pages.PaymentModel
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Payment</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background: #f4f6f9;
+        }
+
+        .card {
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container mt-4">
+        <h4>Customer Payment Collection</h4>
+
+        <div class="card mb-3">
+            <div class="card-body">
+
+                <div class="row mb-3">
+                    <div class="col-md-4">
+                        <label>Select Customer</label>
+                        <select class="form-select">
+                            <option>ABC Supermarket</option>
+                            <option>City Stores</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label>Payment Method</label>
+                        <select class="form-select">
+                            <option>Cash</option>
+                            <option>Cheque</option>
+                            <option>Bank Transfer</option>
+                            <option>Credit Adjustment</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label>Payment Date</label>
+                        <input type="date" class="form-control">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label>Payment Amount</label>
+                        <input type="number" class="form-control" placeholder="5000">
+                    </div>
+                    <div class="col-md-6">
+                        <label>Reference No</label>
+                        <input type="text" class="form-control" placeholder="Cheque / Bank Ref No">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="card mb-3">
+            <div class="card-body">
+                <h6>Outstanding Invoices</h6>
+                <table class="table table-bordered text-center">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Invoice No</th>
+                            <th>Date</th>
+                            <th>Balance</th>
+                            <th>Allocate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>INV-001</td>
+                            <td>2026-01-01</td>
+                            <td>8000</td>
+                            <td><input type="checkbox"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="text-end">
+            <button class="btn btn-success btn-lg">Save Payment</button>
+        </div>
+
+    </div>
+</body>
+</html>

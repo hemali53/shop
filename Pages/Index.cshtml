@@ -1,0 +1,55 @@
+﻿@page
+@model shop.Pages.IndexModel
+@{
+    ViewData["Title"] = "Distribution Management Software";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+    .hero {
+        background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+        color: white;
+        padding: 80px 20px;
+        border-radius: 20px;
+    }
+
+    .feature-box {
+        background: white;
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,.1);
+    }
+</style>
+
+<div class="container mt-4">
+
+    <div class="hero text-center mb-4">
+        <h1 class="display-5 fw-bold">Distribution Management Software</h1>
+        <p class="lead">System Documentation & Overview</p>
+        <p>
+            This system is designed to manage customers, sales, purchasing, stock, payments, and reports efficiently in a distribution business.
+        </p>
+    </div>
+
+    <div class="row text-center mb-4">
+        <div class="col-md-4">
+            <div class="feature-box">
+                <h5>Customer Management</h5>
+                <p>Register, update, and control customer credit details and routes.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature-box">
+                <h5>Sales & Payments</h5>
+                <p>Generate invoices, manage outstanding payments and collections.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="feature-box">
+                <h5>Stock Control</h5>
+                <p>Track stock batches, expiry dates and low stock alerts.</p>
+            </div>
+        </div>
+    </div>
+</div>
